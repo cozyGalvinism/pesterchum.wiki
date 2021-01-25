@@ -32,7 +32,7 @@ These commands are sent in the `#pesterchum` channel, so make sure to send them 
 
 **Important:** These commands do not receive the usual command prefix (/) but are rather sent as regular messages. The clients will parse these messages and update their users and states accordingly.
 
-* `MOOD >[mood number]` - Sets the mood of your client. The list of moods can be found [here](./Moods.md)
+* `MOOD >[mood number]` - Sets the mood of your client. The list of moods can be found [here](./Moods)
 * `GETMOOD [nick names delimited by nothing]` - Requests the mood of all specified users.
 * `COLOR >[red value between 0 and 255],[green value between 0 and 255],[blue value between 0 and 255]` - Announces your chat colour to be this colour.
 
