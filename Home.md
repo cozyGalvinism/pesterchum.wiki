@@ -1,0 +1,1 @@
+This documentation will contain information on how the original Pesterchum was implemented onto IRC!
